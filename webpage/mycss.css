@@ -1,0 +1,242 @@
+
+
+    body {
+        margin: 5px;
+        background-image: url(images/mountn.png), url(images/sky.png);
+        background-position: left 220px, top;
+        background-size: 1600px 900px, 1600px 220px;
+
+        background-repeat: no-repeat, no-repeat;
+
+
+        }
+
+        .pixelify-sans-uniquifier {
+
+        font-family: "Pixelify Sans", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: weight;
+        font-style: normal;
+        }
+
+        a:hover {
+            color: #1cfc03
+        }
+
+
+
+
+
+        .body {
+            background-image: url(images/mountn.png);
+            background-position: center;
+            background-size: 10px 700px;
+
+
+
+        }
+
+        .top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            
+            width: 200px;
+            border-radius: 200px;
+            border-top-left-radius: 1px;
+            border-bottom-left-radius: 1px;
+            margin-right: 100px;
+
+        }
+
+        .link1 {
+
+
+            margin-top: 10px;
+            position: absolute;
+            left: 1500px;
+            top: 50px;
+            text-decoration: none;
+            background-color: rgb(204, 37, 31);
+            border-radius: 10px;
+            color: white;
+            margin: 1px;
+            padding: 5px;
+        }
+
+
+
+        .link2 {
+            margin-top: 10px;
+            position: absolute;
+            left: 1390px;
+            top: 50px;
+            text-decoration: none;
+
+            border-radius: 10px;
+            color: black;
+            margin: 1px;
+            padding: 5px;
+
+
+        }
+
+        .minecraft-img {
+            width: 120px;
+            position: absolute;
+            left: 50px;
+            top: 250px;
+
+
+        }
+
+        .h1 {
+            position: absolute;
+            left: 250px;
+            top: 0px;
+            font-size: 60px;
+
+
+        }
+
+        
+
+        .text-mincraft1 {
+            position: absolute;
+            top: 390px;
+            left: 50px;
+        }
+
+        .text-mincraft2 {
+            position: absolute;
+            top: 360px;
+            left: 50px;
+        }
+
+        .terraria-img {
+            width: 120px;
+            height: 120px;
+            position: absolute;
+            left: 400px;
+            top: 250px;
+
+        }
+        .terraria-text{
+            position: absolute;
+            left: 400px;
+            top: 360px;
+           
+
+        }
+        .ark-img{
+            width: 120px;
+            height: 120px;
+            position: absolute;
+            left: 740px;
+            top: 250px;
+        }
+        
+        .super-img{
+            width: 120px;
+            height: 120px;
+            position: absolute;
+            left: 1100px;
+            top: 250px;
+            
+        }
+        .red-img{
+            width: 120px;
+            height: 120px;
+            position: absolute;
+            top: 500px;
+            left: 50px;
+
+
+        }
+        .dark-img{
+            width: 120px;
+            height: 120px;
+            position: absolute;
+            top: 500px;
+            left: 400px;
+
+
+
+        }
+        .kinght-img{
+            width: 120px;
+            height: 120px;
+            position: absolute;
+            top: 500px;
+            left: 1100px;
+        }
+        .u-img{
+            width: 120px;
+            height: 120px;
+            position: absolute;
+            top: 500px;
+            left: 740px;
+        
+        }
+        
+
+        .dark-text{
+            position: absolute;
+            left: 400px;
+            top: 610px;
+        }
+        .red-text{
+            position: absolute;
+            left:60px;
+            top: 610px;
+        }
+        .u-text{
+            position: absolute;
+            left:740px;
+            top: 610px;
+        }
+        .ark-text{
+            position: absolute;
+            left: 740px;
+            top: 360px;
+
+        }
+        .super-text{
+            position: absolute;
+            left: 1100px;
+            top: 360px;
+
+        }
+        .kinght-text{
+            position: absolute;
+            left:1100px;
+            top: 610px;
+
+        }
+
+        .img-change{
+         position: absolute;
+            left:1100px;
+            top: 60px;
+            width: 100px;
+        }
+        /*button*/
+        .button_index2{
+            height: 50px;
+            width: 50px;
+            border-radius: 10px;
+            background-color:red;
+            color: #e0e0e0;
+            position: absolute;
+            left: 1530px;
+            top: 100px;
+            margin: 10px;
+            text-decoration: none;
+            
+        }
+        
+    
+        
